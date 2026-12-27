@@ -1,0 +1,33 @@
+{
+ "n": 4845,
+ "name": "Thrift & Vintage Hunting Planner",
+ "function": "Local thrift & vintage hunting planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#72efdd",
+ "layout": "fitting",
+ "port": 48450,
+ "defaults": [
+  38.0,
+  9.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned thrift finds",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"6\"/><path d=\"M68 68 L94 94\" stroke=\"#72efdd\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M38 50 h24 M50 38 v24\" stroke=\"#72efdd\" stroke-width=\"4\"/></svg>"
+}
