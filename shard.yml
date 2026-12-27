@@ -1,0 +1,10 @@
+name: ara4845
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Thrift & Vintage Hunting Planner — Local thrift & vintage hunting planner with goals, tasks, deadlines and on-device reminders (ARA 4845, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4845:
+    main: src/main.cr
